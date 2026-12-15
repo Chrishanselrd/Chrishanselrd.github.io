@@ -1,396 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Website</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Chrishansel</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chrishansel — AI product and business development professional with a background in computer science and software engineering.">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta property="og:title" content="Chrishansel | AI Product &amp; Business Development">
+  <meta property="og:description" content="Bridging technology, product thinking and business needs.">
+  <meta property="og:type" content="website">
+  <title>Chrishansel | AI Product &amp; Business Development</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mediaqueries.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#profile" aria-label="Chrishansel home"><span class="brand-mark" aria-hidden="true">c.</span><span>Chrishansel</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Career</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></li>
+      </ul>
     </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Chrishansel</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="profile" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> BASED IN INDONESIA · TECHNOLOGY &amp; BUSINESS</p>
+        <h1 id="hero-title">Hi, I'm<br>Chrishansel<span class="accent">.</span></h1>
+        <p class="hero-role">AI Product &amp; Business Development</p>
+        <p class="hero-description">I connect technical possibilities with real business needs, turning ideas into practical solutions through product thinking, collaboration and a software engineering mindset.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
         </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        <div class="socials" aria-label="Professional profiles">
+          <a href="https://www.linkedin.com/in/chrishansel-dimiputra/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Chrishanselrd">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container" id="profile-pic-container">
-        <img
-          src="./assets/profile-pic.jpeg"
-          alt="Chrishansel profile picture"
-        />
+      <figure class="hero-figure">
+        <div class="portrait-frame"><img src="assets/profile-pic.jpeg" alt="Portrait of Chrishansel" fetchpriority="high"></div>
+        <figcaption><span>Curious by nature.</span><span>Builder by choice.</span></figcaption>
+      </figure>
+    </section>
+    <div class="wrap principles" aria-label="Areas of focus">
+      <span>01 / <strong>AI &amp; automation</strong></span>
+      <span>02 / <strong>Business development</strong></span>
+      <span>03 / <strong>Software engineering</strong></span>
+    </div>
+    <section class="section wrap" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2 id="about-title">A technical thinker.<br>A business mindset.</h2>
       </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Chrishansel</h1>
-        <p class="section__text__p2">Software Engineer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/ChrishanselD Resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/in/chrishansel-dimiputra/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/Chrishanselrd'"
-          />
+      <div class="about-grid">
+        <div class="about-photo"><img src="assets/about-me.jpeg" alt="Chrishansel" loading="lazy"></div>
+        <div class="about-copy">
+          <p class="lead">My background in computer science gives me a foundation for understanding how technology works. My experience in business development helps me understand why it matters.</p>
+          <p>I graduated from the University of Washington Bothell in 2024 and now work across AI, enterprise technology and solution development. I enjoy translating complex technical concepts into clear use cases, identifying opportunities and working with teams to bring ideas closer to implementation.</p>
+          <div class="fact-grid">
+            <div><span class="fact-label">Education</span><strong>B.S. Computer Science &amp; Software Engineering</strong><small>University of Washington Bothell · 2024</small></div>
+            <div><span class="fact-label">Professional focus</span><strong>AI product &amp; enterprise solutions</strong><small>Business development · presales · partnerships</small></div>
+          </div>
         </div>
       </div>
     </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-me.jpeg"
-            alt="Profile picture"
-            class="about-pic"
-          />
+    <section class="section career" id="experience" aria-labelledby="career-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">02 / CAREER</p>
+          <h2 id="career-title">Experience that connects<br>ideas to execution.</h2>
         </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>Fresh Graduate</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.Sc. Computer Science & Software Engineering</p>
-            </div>
+        <article class="career-card">
+          <div class="career-meta">
+            <p class="pill"><span class="status-dot"></span> Current role</p>
+            <h3>Business Development Manager</h3>
+            <p class="company">PT Sisindokom Lintasbuana · Jakarta, Indonesia</p>
           </div>
-          <div class="text-container">
-            <p>
-              Hello! I’m excited to share that I recently graduated from the
-              University of Washington Bothell with a degree in Computer Science
-              and Software Engineering. I’m passionate about using technology to
-              make a positive impact on people’s lives and enhance social
-              connections. Throughout my studies, I had the chance to work on a
-              variety of projects and an internship where I dove into Java,
-              Python, and C++, focusing on machine learning and tackling
-              real-world challenges. I’m a hardworking individual who’s always
-              eager to learn and grow. Looking forward to what comes next!
-            </p>
+          <div>
+            <p>I work at the intersection of enterprise technology and commercial opportunities, collaborating with technical teams and partners to define solutions that address customer needs.</p>
+            <ul class="career-list">
+              <li>Identify AI and enterprise technology opportunities.</li>
+              <li>Coordinate partner engagements, presales and solution discussions.</li>
+              <li>Translate business requirements into use cases, proposals and proof-of-concept plans.</li>
+              <li>Support product development and go-to-market initiatives.</li>
+            </ul>
           </div>
-        </div>
+        </article>
+        <article class="career-card education-card">
+          <div class="career-meta"><p class="eyebrow">2024 / EDUCATION</p><h3>Computer Science &amp; Software Engineering</h3><p class="company">University of Washington Bothell</p></div>
+          <p>Built a foundation in programming, software design, cloud computing and machine learning through coursework, collaborative projects and a capstone.</p>
+        </article>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
     </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Java</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C++</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Other Tools &</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Figma</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Canva</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>AWS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Azure</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow">03 / SELECTED WORK</p><h2 id="projects-title">Things I've worked on.</h2></div>
+        <p class="heading-note">A selection of personal and academic projects, alongside my professional focus on applied AI.</p>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/Reemedy.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Reemedy</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Y-Diallo/Reemedy'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://reemedy-backend.web.app/'"
-              >
-                Live Demo
-              </button>
-            </div>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-art split-art" aria-hidden="true">
+            <div class="mock-phone"><div class="mock-top">split<span>.</span></div><div class="mock-label">SHARED RECEIPT</div><div class="mock-row"><i></i><b></b><em></em></div><div class="mock-row"><i></i><b></b><em></em></div><div class="mock-row"><i></i><b></b><em></em></div><div class="mock-total">Fair share <span>✓</span></div></div>
+            <span class="art-label">PRODUCT CONCEPT / UI ILLUSTRATION</span>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/Capstone Poster 48x36 (1).png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">
-              EEG Emotion Classification
-            </h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Chrishanselrd/Capstone'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Tracer</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
+          <div class="project-info"><div class="project-kicker">PERSONAL PRODUCT <span>IN DEVELOPMENT</span></div><h3>Split</h3><p>A collaborative bill-splitting app concept for Indonesian users, combining receipt OCR, shared item selection and payment tracking.</p><div class="tags"><span>React</span><span>Firebase</span><span>Gemini OCR</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image remedy"><img src="assets/Reemedy.png" alt="Reemedy project screenshot" loading="lazy"></div>
+          <div class="project-info"><div class="project-kicker">TEAM PROJECT</div><h3>Reemedy</h3><p>A collaborative software project developed during my studies, where I gained experience working on a team and building a web application.</p><div class="project-links"><a href="https://github.com/Y-Diallo/Reemedy">Repository ↗</a><a href="https://reemedy-backend.web.app/">Live demo ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image capstone"><img src="assets/Capstone%20Poster%2048x36%20(1).png" alt="EEG emotion classification research poster" loading="lazy"></div>
+          <div class="project-info"><div class="project-kicker">MACHINE LEARNING / CAPSTONE</div><h3>EEG Emotion Classification</h3><p>Explored machine learning for emotion classification using electroencephalography (EEG) data as part of my university capstone.</p><div class="tags"><span>Machine learning</span><span>EEG</span></div><div class="project-links"><a href="https://github.com/Chrishanselrd/Capstone">Repository ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art ai-art" aria-hidden="true"><div class="ai-node">AI</div><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><div class="ai-chip chip-one">Data</div><div class="ai-chip chip-two">People</div><div class="ai-chip chip-three">Workflow</div><span class="art-label">PROFESSIONAL FOCUS</span></div>
+          <div class="project-info"><div class="project-kicker">ENTERPRISE TECHNOLOGY</div><h3>Applied AI &amp; automation</h3><p>My professional focus includes exploring AI use cases for enterprise operations, knowledge management and business process automation.</p><div class="tags"><span>Use case discovery</span><span>Solution planning</span><span>AI</span></div></div>
+        </article>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
     </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p>
-            <a href="mailto:examplemail@gmail.com">Chrishanselrd@gmail.com</a>
-          </p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p>
-            <a href="https://www.linkedin.com/in/chrishansel-dimiputra/"
-              >LinkedIn</a
-            >
-          </p>
+    <section class="section expertise" id="expertise" aria-labelledby="expertise-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">04 / EXPERTISE</p><h2 id="expertise-title">Where I bring value.</h2></div>
+        <div class="expertise-grid">
+          <article class="expertise-card"><span class="number">01</span><h3>Business &amp; product</h3><p>Understanding needs, shaping opportunities and collaborating across teams.</p><ul><li>Business development &amp; partnerships</li><li>Product discovery &amp; requirements</li><li>Presales &amp; proposal development</li><li>Proof-of-concept planning</li></ul></article>
+          <article class="expertise-card"><span class="number">02</span><h3>AI &amp; automation</h3><p>Finding practical ways to apply AI to enterprise and consumer workflows.</p><ul><li>AI use case identification</li><li>LLMs &amp; OCR applications</li><li>Machine learning foundations</li><li>Workflow automation</li></ul></article>
+          <article class="expertise-card"><span class="number">03</span><h3>Software &amp; tools</h3><p>Software engineering foundations for technical conversations and prototyping.</p><ul><li>Python, Java, C++, JavaScript &amp; SQL</li><li>React &amp; Firebase</li><li>AWS, Azure &amp; Git</li><li>Figma &amp; Canva</li></ul></article>
         </div>
       </div>
     </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2024 Chrishansel. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div><p class="eyebrow">05 / CONTACT</p><h2 id="contact-title">Let's build<br>something meaningful<span>.</span></h2><p>I'm always interested in conversations about AI, product ideas and technology that solves real problems.</p></div>
+        <div class="contact-links"><a href="mailto:Chrishanselrd@gmail.com"><span><small>EMAIL</small>Send me a message</span><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/chrishansel-dimiputra/"><span><small>LINKEDIN</small>Connect professionally</span><span aria-hidden="true">↗</span></a><a href="https://github.com/Chrishanselrd"><span><small>GITHUB</small>Explore my code</span><span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#profile"><span class="brand-mark" aria-hidden="true">c.</span>Chrishansel</a><p>© <span id="year">2026</span> Chrishansel</p><a href="#profile">Back to top ↑</a></footer>
+</body>
 </html>
